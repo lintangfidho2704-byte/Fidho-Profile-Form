@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-image: url(../assets/bg.jpg);
+    background-size:cover;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding-left: 500px;
+    padding-right: 500px;
+    box-shadow: 10px 5px 30px rgba(27, 27, 27, 0.644);
+}
+
+nav:hover {
+    background-color: rgba(0, 0, 0, 0.9); 
+    transition: background-color 0.5s ease;
+    transition: box-shadow 0.5s ease;
+    box-shadow: 0px 0px 30px rgb(223, 219, 30);
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.container {
+    display: flex;
+    color: orange;
+    justify-content: space-between;
+}
+
+#container2 {
+    color: white;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    list-style: none;
+    gap: 1.5em;
+
+}
+
+.links a {
+    text-decoration: none;;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+
+.links a:hover {
+    color: orange;
+}
+
+
+/* Header */
+header {
+    background-color: rgba(16, 170, 190, 0.5);
+    text-align: center;
+    padding: 20px;
+    box-shadow: 10px 5px 30px rgba(27, 27, 27, 0.644);
+}
+
+header:hover {
+    background-color: rgba(16, 170, 190, 0.7);
+    transition: 500ms;
+    box-shadow: 0px 0px 30px rgb(16, 170, 190);
+}
+
+header img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 10px;
+    object-position: 0vh 0.1vh;
+    border: 5px solid white;
+    box-shadow: 0px 0px 30px rgba(27, 27, 27, 0.644);
+}
+
+header img:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+.foto-profil h1 {
+    font-size: 60px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 0px;
+    text-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+.foto-profil p {
+    font-size: 30px;
+    margin-top: 0px;
+    color: rgb(211, 142, 190);
+    font-weight: 800;
+}
+
+/*Article*/
+article {
+    background-color: rgba(27, 27, 27, 0.644);
+    padding: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 30px rgba(27, 27, 27, 0.644);
+}
+
+article:hover {
+    box-shadow: 0px 0px 30px rgb(27, 27, 27);
+    transform: scale(1.01);
+    transition: 500ms;
+    background-color: rgba(27, 27, 27, 0.8);
+}
+.about h2{
+    color: rgb(198, 223, 223);
+    font-weight: 700;
+    font-size: 50px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.about p {
+    color: rgb(255, 255, 255);
+    margin-top: 0px;
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 10px;
+}
+
+/*Section*/
+section {
+    display: flex;
+    justify-content:space-around;
+    gap: 1em;
+    padding-left: 200px;
+    padding-right: 200px;
+    
+}
+
+.me {
+    background-color: rgba(9, 51, 48, 0.6);
+    width: 450px;
+    height: 420px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 30px rgba(27, 27, 27, 0.644);
+}
+
+.me:hover {
+    box-shadow: 0px 0px 30px rgb(27, 27, 27);
+    transform: scale(1.01);
+    transition: 500ms;
+    background-color: rgba(9, 51, 48, 0.8);
+}
+
+.me h2 {
+    color: rgb(198, 223, 223);
+    font-size: 30px;
+    text-align: center;
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+
+.me h2 img {
+    width: 50px;
+    padding-right: 10px;
+}
+
+.me ul {
+    list-style: none;
+    text-align: center;
+    padding-left: 0px;
+}
+
+.me li {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.me #nim img{
+    width: 50px;
+    padding-right: 20px;
+}
+
+.me #nim {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 50px;
+}
+
+.me #major img {
+    width: 50px;
+    padding-right: 20px;
+}
+
+.me #major {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 50px;
+    padding-top: 15px;
+}
+
+.me #email img {
+    width: 50px;
+    padding-right: 20px;
+}
+
+.me #email {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding-left: 50px;
+    padding-top: 15px;
+}
+
+.matkul {
+    background-color: rgba(248, 183, 85, 0.7);
+    width: 450px;
+    height: 420px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 30px rgba(27, 27, 27, 0.644);
+}
+
+.matkul:hover {
+    box-shadow: 0px 0px 30px rgb(27, 27, 27);
+    transform: scale(1.01);
+    transition: 500ms;
+    background-color: rgba(247, 172, 61, 0.9)
+}
+
+.matkul h2 img {
+    width: 50px;
+    padding-right: 10px;
+}
+
+.matkul h2 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+
+.matkul ul {
+    list-style: none;
+    text-align: center;
+    padding-left: 0px;
+}
+
+.matkul li {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 3;
+}
+
+.hobi {
+    background-color: #A5D6A7;
+    width: 450px;
+    height: 420px;
+    border-radius: 25px;
+    box-shadow: 0px 0px 30px rgba(27, 27, 27, 0.644);
+}
+
+.hobi:hover {
+    box-shadow: 0px 0px 30px rgb(27, 27, 27);
+    transform: scale(1.01);
+    transition: 500ms;
+    background-color: rgba(109, 202, 112, 0.9)
+}
+
+.hobi h2 img {
+    width: 50px;
+    padding-right: 10px;
+}
+.hobi h2{
+    color: rgb(43, 17, 56);
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+
+.hobi ul {
+    list-style: none;
+    text-align: center;
+    padding-left: 0px;
+}
+
+.hobi li {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 3;
+    color: white;
+}
+
+/*Form*/
+aside {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.title {
+    font-size: 28px;
+    color: royalblue;
+    font-weight: 600;
+    letter-spacing: -1px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.title::before,.title::after {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    left: 0px;
+    background-color: royalblue;
+}
+
+.title::before {
+    width: 18px;
+    height: 18px;
+    background-color: royalblue;
+}
+
+.title::after {
+    width: 18px;
+    height: 18px;
+    animation: pulse 1s linear infinite;
+}
+
+.message, .signin {
+    color: rgba(88, 87, 87, 0.822);
+    font-size: 14px;
+}
+
+.signin {
+    text-align: center;
+}
+
+.signin a {
+    color: royalblue;
+}
+
+.signin a:hover {
+    text-decoration: underline royalblue;
+}
+
+.flex {
+    display: flex;
+    width: 100%;
+    gap: 6px;
+}
+
+.form label {
+    position: relative;
+}
+
+.form label .input {
+    width: 100%;
+    padding: 10px 10px 20px 10px;
+    outline: 0;
+    border: 1px solid rgba(105, 105, 105, 0.397);
+    border-radius: 10px;
+}
+
+.form label .input + span {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: grey;
+    font-size: 0.9em;
+    cursor: text;
+    transition: 0.3s ease;
+}
+
+.form label .input:placeholder-shown + span {
+    top: 15px;
+    font-size: 0.9em;
+}
+
+.form label .input:focus + span,.form label .input:valid + span {
+    top: 30px;
+    font-size: 0.7em;
+    font-weight: 600;
+}
+
+.form label .input:valid + span {
+    color: green;
+}
+
+.submit {
+    border: none;
+    outline: none;
+    background-color: royalblue;
+    padding: 10px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+    transform: .3s ease;
+}
+
+.submit:hover {
+    background-color: rgb(56, 90, 194);
+}
+
+@keyframes pulse {
+    from {
+    transform: scale(0.9);
+    opacity: 1;
+}
+    to {
+    transform: scale(1.8);
+    opacity: 0;
+    }
+}
+
+footer {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.3);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
+    color: white;
+    position: relative;
+    bottom: 0;
+    font-size: 14px;
+}
